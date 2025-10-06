@@ -1,0 +1,114 @@
+/* Body */
+body {
+    font-family: 'Arial', sans-serif;
+    /* border: solid; */
+    margin: 0;
+    padding: 0;
+    background-color: lightgrey;
+    color: #333;
+    padding-bottom: 60px; /* leave space for footer height */
+
+   }
+/* Body */
+
+
+/* Header */
+header {
+  background-color: #CB6015;  
+  color: #ffffff;  
+  padding: 20px;
+  display: flex;                 /* enable flexbox */
+  justify-content: space-between; /* push items apart */
+  align-items: center;           /* vertically center items */
+}
+
+  header h1 {
+       font-family: 'Arial', sans-serif;
+       margin: 0px 0px 20px;
+       font-size: 40px;
+       text-align: left;
+    }
+  
+    #special {
+       color:red;
+   }
+  
+  nav ul li {
+       font-family: 'Arial', sans-serif;
+       display: inline;
+       margin: 0 15px 0px 15px;
+       text-align: right;
+   }
+
+  nav li a {
+       font-family: 'Arial', sans-serif;
+       color: #ffffff;
+       text-decoration: none;
+       font-size: 20px;
+   }
+ 
+  nav ul li a:hover {
+       text-decoration: underline;
+   } 
+/* Header */
+
+  /* Section Styling */
+   section {
+       padding: 30px;
+       background-color: #ffffff; /* White */
+       margin: 30px auto;
+       border-radius: 10px;
+       box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+       width: 80%;
+   }
+  /* Section Styling */
+
+
+/* Footer */
+  footer {
+       background-color: #CB6015; /* Navy Blue */
+       color: #ffffff; /* White */
+       text-align: center;
+       padding: 10px;
+       position: static;
+       bottom: 0;
+       width: 100%;
+   }
+   
+  footer p {
+       margin: 10;
+   }
+/* Footer */
+
+   h2 {
+       color: navy
+   }
+
+   h3 {
+       color: #cc5500; /* Burnt Orange */
+   }
+  
+  hr {
+       border: 0;
+       height: 2px;
+       background: navy; /* Navy Blue */
+   }
+   
+   img {
+      border-radius: 10px;
+      margin: 20px;
+      width: 35%;
+   }
+  
+      #results {
+       text-align: center;
+       color:red
+   }
+
+.rename-row {
+  display: flex;
+  justify-content: center; /* center children */
+  align-items: center;
+  gap: 24px;               /* space between */
+  margin: 24px 0;
+}

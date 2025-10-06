@@ -1,0 +1,13 @@
+export default function Footer( {
+    year = new Date().getFullYear()}) {
+    return (
+        <>
+            <footer>
+                <p>&copy;{`${year} CodeCraft Labs. All rights reserved.`}</p>
+            </footer>
+
+            <hr></hr>
+        </>
+        
+    )
+}

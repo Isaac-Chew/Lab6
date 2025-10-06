@@ -1,0 +1,15 @@
+/* Global reset */
+* { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: lightgrey;      /* your site bg */
+  color: #333;
+  /* leave room for fixed footer if you use one */
+  padding-bottom: 60px;
+}
+
